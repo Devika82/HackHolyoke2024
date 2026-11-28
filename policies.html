@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS">
+    <meta name="description" content="description">
+</head>
+
+<body>
+    <style>
+        .accordion {
+            background-color: #eee;
+            color: #444;
+            cursor: pointer;
+            padding: 18px;
+            width: 96%;
+            text-align: left;
+            border: none;
+            outline: none;
+            transition: 0.4s;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+
+
+        .active,
+        .accordion:hover {
+            background-color: #ccc;
+        }
+
+        .panel {
+            padding: 0 18px;
+            background-color: white;
+            display: none;
+            overflow: hidden;
+            width: 92%;
+            border-radius: 10px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+
+        button {
+            background-color: rgb(255, 255, 255);
+            margin-left: 10px;
+            border-radius: 10px;
+            padding: 10px;
+            width: 120px;
+
+        }
+
+        button:hover {
+            background-color: #ccc;
+        }
+
+
+        body {
+            overflow-x: hidden;
+            background: rgb(255, 176, 125);
+            background: linear-gradient(90deg, rgba(255, 176, 125, 1) 35%, rgba(208, 129, 255, 1) 100%);
+        }
+
+        img {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 90%;
+            height: 70;
+            box-sizing: border-box;
+        }
+
+        figcaption {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 50%;
+            box-sizing: border-box;
+            text-align: center;
+            font-size: 20px
+        }
+
+        .logo {
+            margin-left: 50px;
+            margin-right: 50px;
+            border-radius: 30px;
+            text-align: center;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .navbar {
+            font-family: Horizon, sans-serif;
+            padding-right: 15px;
+            padding-left: 15px;
+            top: 150px;
+            width: 100%;
+
+            overflow: hidden;
+            align-items: center;
+        }
+
+        .navdiv {
+            text-align: center;
+        }
+
+        .photo-container {
+            position: relative;
+            width: 100%;
+            /* This will make the container's height relative to the logo size */
+            display: flex;
+            justify-content: center;
+            /* Align logo horizontally */
+            align-items: center;
+            /* Align logo vertically */
+            flex-direction: column;
+            /* Stack items vertically */
+            text-align: center;
+        }
+
+        .photo {
+            filter: blur(5px);
+            /* Adjust the blur level (in pixels) */
+            transition: filter 0.3s ease;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 140%;
+            object-fit: cover;
+            /* Ensure the photo covers the container */
+            z-index: -1;
+            /* Send the image behind the logo */
+        }
+    </style>
+
+    <div class="photo-container">
+        <img class="photo" src="usMap.png" class="photo">
+        <h1 class="logo"
+            style="font-size: 40px; color: #000000; text-align: center; font-family: 'Horizon', sans-serif; border-radius: 25px;">
+            <br>STATE-BY-STATE POLICIES<br><br>
+        </h1>
+    </div>
+
+
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="topnav">
+                <a href="hackathonHome.html"><button type="button">Home<br>Screen</button></a>
+                <a href="emotionalSupport.html"><button type="button">Find<br>Support</button></a>
+                <a href="learn.html"><button type="button">Learn About Abortion</button></a>
+                <a href="action.html"><button type="button">Take <br />Action!</button></a>
+            </div>
+        </div>
+
+    </nav>
+    <br><br>
+    <img src="StatesMap.png">
+    <figcaption>This image describes how restrictive each state's abortion policy is</figcaption>
+    </p>
+    <br>
+    <button class="accordion">Alabama</button>
+    <div class="panel">
+        <p>• Abortion is completely banned with very limited exceptions<br><br>
+            • State constitution explicitly excludes abortion rights<br><br>
+            • Patients forced to wait 48 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • Patients forced to get an ultrasound even if medically unnecessary<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be obtained in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+    <button class="accordion">Alaska</button>
+    <div class="panel">
+        <p>
+            • Abortion is not restricted based on gestational duration<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State Medicaid funds cover abortion<br>
+
+        </p>
+    </div>
+    <button class="accordion">Arizona</button>
+    <div class="panel">
+        <p>• Abortion is banned at 15 weeks and later
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 24 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Medication abortion must be obtained in person because state bans the use of telehealth or
+            requires in-person visit
+            <br><br>• Mailing abortion pills to patients is banned
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• Medication abortion is restricted through unnecessary regulations
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+    <button class="accordion">Arkansas</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 72 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Medication abortion must be provided in person because state bans the use of telehealth or
+            requires in-person visit
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• Medication abortion is restricted through unnecessary regulations
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">California</button>
+    <div class="panel">
+        <p>• State constitution protects abortion rights
+            <br><br>• Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Private health insurance plans are required to cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State fund helps patients pay for abortion care
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br><br>• State law protects data privacy for patients seeking reproductive health care
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Colorado</button>
+    <div class="panel">
+        <p>• Abortion is not restricted based on gestational duration
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Parental notice is required for a minor's abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Connecticut</button>
+    <div class="panel">
+        <p>• Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+    <button class="accordion">Delaware</button>
+    <div class="panel">
+        <p>• Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Parental notice is required for a minor's abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">DC</button>
+    <div class="panel">
+        <p>• The District of Columbia is under the jurisdiction of the US Congress, which means that Congress reviews
+            all DC legislation, including anything related to abortion, before it can become law. Congress can modify or
+            even overturn such legislation and it can impose unwanted laws on DC
+            <br><br>• Abortion is not restricted based on gestational duration
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Florida</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Parental notice is required for a minor's abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Georgia</button>
+    <div class="panel">
+        <p>• Abortion is banned at 6 weeks and later
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 24 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Medication abortion must be obtained in person because state bans the use of telehealth or
+            requires in-person visit
+            <br><br>• Mailing abortion pills to patients is banned
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Parental notice is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Hawaii</button>
+    <div class="panel">
+        <p>• Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Idaho</button>
+    <div class="panel">
+        <p>• Abortion is completely banned with very limited exceptions.
+            <br><br>• Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Private health insurance of abortion is banned except in very limited circumstances
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Illinois</button>
+    <div class="panel">
+        <p>• Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Private health insurance plans are required to cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br><br>• State law protects data privacy for patients seeking reproductive health care
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Indiana</button>
+    <div class="panel">
+        <p>• Abortion is completely banned with very limited exceptions
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 18 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Private health insurance of abortion is banned except in very limited circumstances
+            <br><br>• Medication abortion must be provided in person because state bans the use of telehealth or
+            requires in-person visit
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• Medication abortion is restricted through unnecessary regulations
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Iowa</button>
+    <div class="panel">
+        <p>• Abortion is banned at 6 weeks and later
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 24 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Parental notice is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Kentucky</button>
+    <div class="panel">
+        <p>• Abortion is completely banned with very limited exceptions
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 24 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Private health insurance of abortion is banned except in very limited circumstances
+            <br><br>• Medication abortion must be provided in person because state bans the use of telehealth or
+            requires in-person visit
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Kansas</button>
+    <div class="panel">
+        <p>• Abortion is banned at 22 weeks and later
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Private health insurance of abortion is banned except in very limited circumstances
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Louisiana</button>
+    <div class="panel">
+        <p>• Abortion is completely banned with very limited exceptions
+            <br><br>• State constitution explicitly excludes abortion rights
+            <br><br>• Patients forced to make two trips—one for in-person counseling and another at least 24 hours later
+            for the abortion
+            <br><br>• Patients forced to get an ultrasound even if medically unnecessary
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Medication abortion must be provided in person because state bans the use of telehealth or
+            requires in-person visit
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Only physicians can provide abortions and not other qualified health care professionals
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Maine</button>
+    <div class="panel">
+        <p>• Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Private health insurance plans are required to cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Maryland</button>
+    <div class="panel">
+        <p>• Abortion is not restricted based on gestational duration
+            <br><br>• Parental notice is required for a minor's abortion
+            <br><br>• Unnecessary regulations are in force and designed to shutter abortion clinics without basis in
+            medical standards
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Private health insurance plans are required to cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Massachusetts</button>
+    <div class="panel">
+        <p>• Abortion is banned at 24 weeks and later
+            <br><br>• Parental consent or notice is required for a minor's abortion
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Private health insurance plans are required to cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State fund helps patients pay for abortion care
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Michigan</button>
+    <div class="panel">
+        <p>
+            • State constitution protects abortion rights
+            <br><br>• Abortion is not restricted based on gestational duration
+            <br><br>• State Medicaid coverage of abortion care is banned except in very limited circumstances
+            <br><br>• Parental consent is required for a minor's abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Minnesota</button>
+    <div class="panel">
+        <p>• Abortion is not restricted based on gestational duration
+            <br><br>• State Medicaid funds cover abortion
+            <br><br>• Qualified health care professionals, not solely physicians, can provide abortions
+            <br><br>• State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic
+            <br><br>• State has a shield law to protect abortion providers from investigations by other states; may
+            cover patients and support organizations
+            <br>
+        </p>
+    </div>
+
+    <button class="accordion">Mississippi</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • Patients forced to make two trips—one for in-person counseling and another at least 24 hours later for the
+            abortion<br><br>
+            • Patients forced to get an ultrasound even if medically unnecessary<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Missouri</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • Patients forced to make two trips—one for in-person counseling and another at least 72 hours later for the
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Private health insurance of abortion is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Parental notice is required for a minor’s abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Montana</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion clinic<br>
+        </p>
+    </div>
+
+    <button class="accordion">Nebraska</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 12 weeks and later<br><br>
+            • Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Private health insurance of abortion is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Nevada</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 24 weeks (since fertilization) and later<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">New Hampshire</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 24 weeks and later<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion clinic<br>
+        </p>
+    </div>
+
+    <button class="accordion">New Jersey</button>
+    <div class="panel">
+        <p>
+            • Abortion is not restricted based on gestational duration<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Private health insurance plans are required to cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">New Mexico</button>
+    <div class="panel">
+        <p>
+            • Abortion is not restricted based on gestational duration<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">New York</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 24 weeks or fetal viability (since commencement of pregnancy)<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Private health insurance plans are required to cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State fund helps patients pay for abortion care<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">North Carolina</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 12 weeks and later
+            • Patients forced to make two trips—one for in-person counseling and another at least 72 hours later for the
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">North Dakota</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy (Note: In North Dakota, the
+            total ban was repealed on 9/26/2024, but no abortion providers currently exist in the state and litigation
+            around the ban is ongoing)<br><br>
+            • Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Private health insurance of abortion is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Ohio</button>
+    <div class="panel">
+        <p>
+            • State constitution protects abortion rights<br><br>
+            • Abortion is banned at 20 weeks (since fertilization) and later<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br>
+        </p>
+    </div>
+
+    <button class="accordion">Oklahoma</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • Patients forced to wait 72 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Private health insurance of abortion is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Mailing abortion pills to patients is banned<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Oregon</button>
+    <div class="panel">
+        <p>
+            • Abortion is not restricted based on gestational duration<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Private health insurance plans are required to cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State fund helps patients pay for abortion care<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">Pennsylvania</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 24 weeks and later<br><br>
+            • Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances Parental consent
+            is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">Rhode Island</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">South Carolina</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 6 weeks and later<br><br>
+            • Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • Patients forced to get an ultrasound even if medically unnecessary<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">South Dakota</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • Patients forced to make two trips—one for in-person counseling and another at least 72 hours later for the
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Tennessee</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • State constitution explicitly excludes abortion rights<br><br>
+            • Patients forced to make two trips—one for in-person counseling and another at least 48 hours later for the
+            abortion<br><br>
+            • Patients forced to get an ultrasound even if medically unnecessary<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br>
+        </p>
+    </div>
+
+    <button class="accordion">Texas</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • Patients forced to make two trips—one for in-person counseling and another at least 24 hours later for the
+            abortion<br><br>
+            • Patients forced to get an ultrasound even if medically unnecessary<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Private health insurance of abortion is banned except in very limited circumstances<br><br>
+            • Medication abortion must be obtained in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor’s abortion<br><br>
+            • Parental notice is required for a minor’s abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Medication abortion is restricted through unnecessary regulations<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Utah</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at 18 weeks and later<br><br>
+            • “Trigger” ban on abortion designed to take effect when Roe was overturned is being litigated in state
+            court<br><br>
+            • Patients forced to make two trips—one for in-person counseling and another at least 72 hours later for the
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Private health insurance of abortion is banned except in very limited circumstances<br><br>
+            • Medication abortion must be obtained in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Vermont</button>
+    <div class="panel">
+        <p>
+            • Abortion is not restricted based on gestational duration<br><br>
+            • State constitution protects abortion rights<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Private health insurance plans are required to cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br>
+        </p>
+    </div>
+
+    <button class="accordion">Virginia</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned starting at the third trimester<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br>
+        </p>
+    </div>
+
+    <button class="accordion">Washington</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy<br><br>
+            • State Medicaid funds cover abortion<br><br>
+            • Private health insurance plans are required to cover abortion<br><br>
+            • Qualified health care professionals, not solely physicians, can provide abortions<br><br>
+            • State provides protections from harassment and physical harm for anyone entering an abortion
+            clinic<br><br>
+            • State has a shield law to protect abortion providers from investigations by other states; may cover
+            patients and support organizations<br><br>
+            • State law protects data privacy for patients seeking reproductive health care<br>
+        </p>
+    </div>
+
+    <button class="accordion">West Virginia</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • State constitution explicitly excludes abortion rights<br><br>
+            • Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Wisconsin</button>
+    <div class="panel">
+        <p>
+            • Abortion is completely banned with very limited exceptions<br><br>
+            • State constitution explicitly excludes abortion rights<br><br>
+            • Patients forced to wait 24 hours after counseling (not required to be in-person) to obtain an
+            abortion<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Medication abortion must be provided in person because state bans the use of telehealth or requires
+            in-person visit<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br><br>
+            • Unnecessary regulations are in force and designed to shutter abortion clinics without basis in medical
+            standards<br>
+        </p>
+    </div>
+
+    <button class="accordion">Wyoming</button>
+    <div class="panel">
+        <p>
+            • Abortion is banned at fetal viability, generally 24–26 weeks of pregnancy<br><br>
+            • State Medicaid coverage of abortion care is banned except in very limited circumstances<br><br>
+            • Parental consent is required for a minor's abortion<br><br>
+            • Parental notice is required for a minor's abortion<br><br>
+            • Only physicians can provide abortions and not other qualified health care professionals<br>
+        </p>
+    </div>
+
+    <br><br>
+
+    <script>
+        var acc = document.getElementsByClassName("accordion");
+        var i;
+
+        for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.display === "block") {
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        }
+    </script>
+
+</body>
+
+</html>

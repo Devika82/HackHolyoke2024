@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS">
+    <meta name="description" content="description">
+    <title>How to Take Action</title>
+</head>
+
+<body>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .tab {
+            border: 0px solid white;
+            background-color: #f2f2f2;
+            width: 30%;
+            border-radius: 10px;
+
+        }
+
+        /* Style the buttons that are used to open the tab content */
+        .tab button {
+            margin-left: 0px;
+            border-radius: 10px;
+            display: block;
+            background-color: inherit;
+            color: black;
+            padding-top: 23px;
+            padding-bottom: 23px;
+            width: 100%;
+            border: none;
+            outline: none;
+            text-align: left;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 17px;
+            max-height: 255px;
+        }
+
+        .tab button:hover {
+            background-color: #ddd;
+        }
+
+        .tab button.active {
+            background-color: #ccc;
+        }
+
+        .tabcontent {
+            display: none;
+            padding-left: 22px;
+            width: 68%;
+            cursor: pointer;
+            transition: 0.3s;
+            box-sizing: border-box;
+            max-height: 255px;
+            overflow-y: scroll;
+
+        }
+
+        body {
+            margin: 15px;
+            overflow-x: hidden;
+            background: rgb(255, 176, 125);
+            background: linear-gradient(90deg, rgba(255, 176, 125, 1) 35%, rgba(208, 129, 255, 1) 100%);
+        }
+
+        .logo {
+            margin-left: 50px;
+            margin-right: 50px;
+            border-radius: 30px;
+            text-align: center;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        button {
+            background-color: rgb(255, 255, 255);
+            margin-left: 10px;
+            border-radius: 10px;
+            padding: 10px;
+            width: 120px;
+        }
+
+        button:hover {
+            background-color: #ccc;
+        }
+
+
+        .navbar {
+            font-family: Horizon, sans-serif;
+            padding-right: 15px;
+            padding-left: 15px;
+            top: 150px;
+            width: 100%;
+            overflow: hidden;
+            align-items: center;
+        }
+
+        .navdiv {
+            text-align: center;
+        }
+
+        .photo-container {
+            position: relative;
+            width: 100%;
+            /* This will make the container's height relative to the logo size */
+            display: flex;
+            justify-content: center;
+            /* Align logo horizontally */
+            align-items: center;
+            /* Align logo vertically */
+            flex-direction: column;
+            /* Stack items vertically */
+            text-align: center;
+        }
+
+        .photo {
+            filter: blur(5px);
+            /* Adjust the blur level (in pixels) */
+            transition: filter 0.3s ease;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 140%;
+            object-fit: cover;
+            /* Ensure the photo covers the container */
+            z-index: -1;
+            /* Send the image behind the logo */
+        }
+    </style>
+
+
+    <div class="photo-container">
+        <img class="photo" src="Fight.png" class="photo">
+        <h1 class="logo"
+            style="font-size: 40px; color: #000000; text-align: center; font-family: 'Horizon', sans-serif; border-radius: 25px;">
+            <br>TAKING ACTION!<br><br>
+        </h1>
+    </div>
+
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="topnav">
+                <a href="hackathonHome.html"><button type="button">Home<br>Screen</button></a>
+                <a href="emotionalSupport.html"><button type="button">Find<br>Support</button></a>
+                <a href="learn.html"><button type="button">Learn About Abortion</button></a>
+                <a href="policies.html"><button type="button">State-By-State Policies</button></a>
+            </div>
+        </div>
+
+    </nav>
+
+    <br>
+    <h3><i>What's the problem?</i></h3>
+    <div class="container">
+        <div class="tab">
+            <button class="tablinks" onclick="openProblem(event, 'State')">State and Federal</button>
+            <button class="tablinks" onclick="openProblem(event, 'Finance')">Finance</button>
+            <button class="tablinks" onclick="openProblem(event, 'Hospital')">Hospitals</button>
+            <button class="tablinks" onclick="openProblem(event, 'Societal')">Societal</button>
+        </div>
+
+        <div id="State" class="tabcontent">
+            <h2>State and Federal Restrictions:</h2>
+            <p>Many states have restrictions on abortion access, such as bans, waiting periods, gestational limits,
+                and parental consent laws. Some states have banned abortion with no exceptions, including for rape or
+                incest.</p>
+        </div>
+
+        <div id="Finance" class="tabcontent">
+            <h2>Financial Problems:</h2>
+            <h3>Insurance Coverage:</h3>
+            <p>Some insurance plans limit coverage for abortion care.</p>
+            <h3>Funding:</h3>
+            <p>Funding for abortion training is restricted.</p>
+            <h3>Travel Costs:</h3>
+            <p>People living in states where abortion is banned or restricted may have to travel out of state to access
+                abortion services, which can incur additional costs.</p>
+        </div>
+
+        <div id="Hospital" class="tabcontent">
+            <h2>Impacts in Healthcare:</h2>
+            <h3>Hospitals:</h3>
+            <p>Hospitals and health care systems may impose restrictions on abortion access.</p>
+            <h3>Lack of Providers:</h3>
+            <p>There is a dearth of clinicians who provide abortions.</p>
+            <h3>Abortion Medication:</h3>
+            <p>People may obtain medication abortion drugs from companies that ship the pills without requiring a
+                clinician
+                visit.</p>
+        </div>
+
+        <div id="Societal" class="tabcontent">
+            <h2>Societal Problems:</h2>
+            <h3>Stigmas:</h3>
+            <p>Abortion is stigmatized, and there is violence against clinicians who provide abortions.</p>
+            <h3>Inequities:</h3>
+            <p>Inequity in abortion access is driven by factors such as income, health insurance disparities, and health
+                provider bias.</p>
+            <h3>Consequences of restrictions:</h3>
+            <p>Increased maternal mortality and morbidity, reduced access to all forms of care, criminalization of
+                healthcare, infringement of privacy rights, and violation of principles of equality and
+                non-discrimination.
+            </p>
+            <br>
+        </div>
+    </div>
+
+    <br><br>
+    <h3><i>What can YOU do?</i></h3>
+    <div class="container">
+        <div class="tab">
+            <button class="tablinks" onclick="openProblem(event, 'Awareness')">Raising Awareness</button>
+            <button class="tablinks" onclick="openProblem(event, 'Political')">Political Engagement</button>
+            <button class="tablinks" onclick="openProblem(event, 'Community')">Community Engagement</button>
+        </div>
+
+        <div id="Awareness" class="tabcontent">
+            <h2>Raise Awareness:</h2>
+            <p>
+                • Share personal experiences and stories of gender inequality on social media or in conversations.
+                <br>• Educate friends, family, and colleagues about important women's rights issues.
+                <br>• Support campaigns and initiatives that highlight the need for gender equality.
+                <br>• Recognize and address how women's rights intersect with other social issues like race, class, and
+                sexual orientation.
+                <br>• Amplify the voices of marginalized women within the feminist movement.
+                <br>
+            </p>
+        </div>
+
+        <div id="Political" class="tabcontent">
+            <h2>Political Engagement:</h2>
+            <p>
+                • Contact elected officials to advocate for policies that support women's rights.
+                <br>• Lobby for legislation related to equal pay, reproductive rights, and workplace protections.
+                <br>• Register to vote and actively participate in elections by supporting candidates who champion
+                women's
+                issues.
+                <br>
+            </p>
+        </div>
+
+        <div id="Community" class="tabcontent">
+            <h2>Community Engagement:</h2>
+            <p>
+                • Volunteer with women's rights organizations working on issues like domestic violence, sexual assault
+                prevention, or economic empowerment.
+                <br>• Organize local events, workshops, or discussions to promote gender equality.
+                <br>• Participate in protests and marches to raise public awareness about key issues.
+                <br>• Support women-owned businesses and advocate for equal pay in the workplace.
+                <br>• Mentor and empower other women in their careers
+                <br>
+            </p>
+        </div>
+    </div>
+
+    <br><br>
+    <script>
+        function openProblem(evt, problem) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tabcontent");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tablinks");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            document.getElementById(problem).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+
+        document.getElementById("defaultOpen").click();
+    </script>
+</body>
+
+</html>

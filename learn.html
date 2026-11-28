@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS">
+    <meta name="description" content="description">
+    <title>Learn About Abortion</title>
+</head>
+
+<body>
+    <style>
+        body {
+            overflow-x: hidden;
+            background: rgb(255, 176, 125);
+            background: linear-gradient(90deg, rgba(255, 176, 125, 1) 35%, rgba(208, 129, 255, 1) 100%);
+        }
+
+        table {
+            background-color: white;
+            cursor: pointer;
+            padding: 30px;
+            width: 100%;
+            text-align: left;
+            border: none;
+            outline: none;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        /* th,
+        td {
+            padding: 15px
+        } */
+
+        .accordion {
+            background-color: #eee;
+            color: #444;
+            cursor: pointer;
+            padding: 18px;
+            margin-right: 10px;
+            width: 98%;
+            text-align: left;
+            border: none;
+            outline: none;
+            transition: 0.4s;
+            margin-bottom: 0;
+        }
+
+        .active,
+        .accordion:hover {
+            background-color: #ccc;
+        }
+
+        .panel {
+            padding: 0 18px;
+            background-color: white;
+            display: none;
+            /*overflow: hidden;*/
+            margin-left: 10px;
+            margin-right: 10px;
+            width: 95%;
+            border-radius: 10px;
+            margin-top: 0;
+        }
+
+        button {
+            background-color: rgb(255, 255, 255);
+            margin-left: 10px;
+            border-radius: 10px;
+            padding: 10px;
+            width: 120px;
+
+        }
+
+        button:hover {
+            background-color: #ccc;
+        }
+
+        .logo {
+            margin-left: 50px;
+            margin-right: 50px;
+            border-radius: 30px;
+            text-align: center;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .navbar {
+            font-family: Horizon, sans-serif;
+            padding-right: 15px;
+            padding-left: 15px;
+            top: 150px;
+            width: 100%;
+
+            overflow: hidden;
+            align-items: center;
+        }
+
+        .navdiv {
+            text-align: center;
+        }
+
+        .photo-container {
+            position: relative;
+            width: 100%;
+            /* This will make the container's height relative to the logo size */
+            display: flex;
+            justify-content: center;
+            /* Align logo horizontally */
+            align-items: center;
+            /* Align logo vertically */
+            flex-direction: column;
+            /* Stack items vertically */
+            text-align: center;
+        }
+
+        .photo {
+            filter: blur(5px);
+            /* Adjust the blur level (in pixels) */
+            transition: filter 0.3s ease;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 140%;
+            object-fit: cover;
+            /* Ensure the photo covers the container */
+            z-index: -1;
+            /* Send the image behind the logo */
+        }
+    </style>
+    <div class="photo-container">
+        <img class="photo" src="Restrictions.png" class="photo">
+        <h1 class="logo"
+            style="font-size: 40px; color: #000000; text-align: center; font-family: 'Horizon', sans-serif; border-radius: 25px;">
+            <br>LEARN ABOUT ABORTION<br><br>
+        </h1>
+    </div>
+
+
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="topnav">
+                <a href="hackathonHome.html"><button type="button">Home<br>Screen</button></a>
+                <a href="emotionalSupport.html"><button type="button">Find<br>Support</button></a>
+                <a href="policies.html"><button type="button">State-By-State Policies</button></a>
+                <a href="action.html"><button type="button">Take <br />Action!</button></a>
+            </div>
+        </div>
+
+    </nav>
+    <br><br>
+    <table>
+        <tr>
+            <td>
+                Abortion means ending a pregnancy. There are two main options: an abortion procedure (also called
+                in-clinic abortion) and the abortion pill (also called medication abortion). Both are safe and
+                effective. Choosing the right kind of abortion for you will depend on how far along you are in your
+                pregnancy, what’s available at the health center where you’re getting the abortion, and what feels most
+                comfortable to you.
+            </td>
+        </tr>
+    </table>
+    <br>
+    <br><br>
+    <button class="accordion">The Abortion Process</button>
+    <div class="panel">
+        <table>
+            <br><br>Your abortion itself — whether you choose the abortion pill or an abortion procedure — will not vary too
+            much from place to place.
+            <br><br>
+            Before your abortion, you’ll be given all the information you need to make an informed decision. After your
+            abortion, your health care provider will give you some instructions about caring for yourself and watching
+            out for things like excessive bleeding and warning signs of infection. In general, abortions are among the
+            safest medical procedures available, and few people who get them have any serious complications.<br><br>
+        </table>
+    </div>
+
+    <button class="accordion">What to Expect</button>
+    <div class="panel">
+        <table>
+            <br><br>
+            Pregnancy can be ended safely at any point.
+            <br><br>
+            
+        <table width=100%>
+            <tr>
+                <th style="width:5%">Pill</th>
+                <th style="width:5%">Procedure</th>
+            </tr>
+
+            <tr>
+                <td>
+                    How it works:
+                    <br>
+                    The abortion pills are generally available earlier in pregnancy and accessible from most in-person
+                    abortion providers, depending on state.
+                    <br><br>
+                    Provider-managed or self-managed:
+                    <br>
+                    The difference between self-managed and provider-managed medication abortion is how the pregnant
+                    person obtains the medication.
+                    Self-managed is typically without the help of a licensed health care provider.
+                    Abortion this way could carry legal risks for both the pregnant person and anyone helping them.
+                    There are multiple ways to use medication abortion pills, typically using misoprostol and
+                    mifepristone (depending on certain factors) for a medication abortion.
+                    <br><br>
+                    How much does it hurt?
+                    <br>
+                    It varies from person to person.
+                    For some people it may be similar to a heavy period and for others it may be more intense.
+                    The pain may for several hours, longer than for the procedure, as the abortion itself takes longer
+                    to be completed with pill.
+                    Cramping should get lighter after the abortion but it varies for each person.
+                    You can take over-the-counter pain medications or your provider may prescribe pain medication for
+                    you to take at home.
+                    In addition to pain medicine, you may find that using a heating pad reduces pain. Other techniques
+                    like breathing exercises and meditation can also help with pain.
+                    <br><br>
+                    Common side effects of double medication abortion:
+                    <br>• Cramping
+                    <br>• Bleeding
+                    <br>• Diarrhea
+                    <br>• Fever and chills
+                    <br>• Nausea or vomiting
+                    <br><br>
+                    Common side effects of single medication abortion:
+                    <br>• Cramping
+                    <br>• Bleeding
+                    <br>• Diarrhea
+                    <br>• Fever and chills
+                    <br>• Nausea or vomiting
+                    <br>• Dizziness
+                    <br>• Headache
+                    <br>• Back Pain
+                    <br>• Feeling Tired
+                    <br><br>
+                    Always contact your health provider if you have any concerns.
+                    <br><br>
+                    Contact <i>Repro Legal Helpline</i> for free and confidential legal information about self-managed
+                    medication.
+                </td>
+                <td>
+                    In general, abortions are among the safest medical procedures available, and few people who get them
+                    have any serious complications.
+                    The rate of major complications is low, at 0.23% (meaning only around 2 out of every 1,000 people
+                    getting an abortion will have major complications).
+                    <br><br>
+                    Before the procedure:
+                    <br>
+                    First, you’ll fill out paperwork. Then you’ll have a counseling appointment with a health care
+                    provider, who will talk you through your options and next steps.
+                    <br>Note: Some states allow virtual counseling appointments, ultrasounds, and abortion at the same
+                    appointment.
+                    <br><br>
+                    During the procedure:
+                    <br>
+                    During the abortion, you’ll be undressed from the waist down with a sheet over your lap, and lie
+                    back on an exam table with your feet in stirrups.
+                    The health care provider will then inject numbing medication into your cervix, then use a gentle
+                    suction to empty your uterus.
+                    The procedure itself typically takes only a few minutes to complete.
+                    <br><br>
+                    After the procedure:
+                    <br>
+                    Afterward, you’ll spend a little time in a recovery room before you can leave. If you’ve been given
+                    sedatives, you’ll need someone to help you get home.
+                    Your health care provider will give you some instructions about caring for yourself and watching out
+                    for things like excessive bleeding and warning signs of infection.
+                    <br><br>
+                    Does it hurt?
+                    <br>
+                    How much the abortion procedure hurts varies from person to person.
+                    Some people have very little pain that feels like mild period cramps, and some people have very
+                    intense pain that feels more like the pain of the contractions you’d have when giving birth.
+                    Many people find that any cramping is gone by the time they leave the place where they had the
+                    abortion, but you may experience some cramping or pain after the procedure.
+                    Pain medication and sedation should be available to you as options should you need them.
+                    <br><br>
+                    When should you contact a health care provider after the procedure?
+                    <br>
+                    Your abortion provider should give you information about when and how to contact them after an
+                    abortion.
+                    You should always reach out to your provider if something doesn’t feel right to you or if you have
+                    questions.
+                    You should definitely contact your abortion provider after an abortion procedure if you experience:
+        
+                    <p style="margin-left: 25px;">
+                        • Excessive bleeding (defined as soaking two pads per hour for two hours in a row),
+                    </p>
+                    <p style="margin-left: 25px;">
+                        • Fever higher than 100.4°F,
+                    </p>
+                    <p style="margin-left: 25px;">
+                        • Pain that is getting worse or that doesn’t go away with over-the-counter pain medication.
+                        <br>
+                        <br>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        
+       
+    </div>
+
+    <button class="accordion">Pill (Pros and Cons)</button>
+    <div class="panel">
+        <br>
+        <table width=100%>
+            <tr>
+                <th style="width:5%">Pros</th>
+                <th style="width:5%">Cons</th>
+            </tr>
+            <tr>
+                <td>The abortion procedure happens all in one place.</td>
+                <td>You usually can’t have anyone there with you in the room during the abortion procedure.</td>
+            </tr>
+            <tr>
+                <td>It’s 98 to 99% effective.</td>
+                <td>You will likely need someone to help get you home (and you definitely will if you’re being sedated,
+                    even if you’re going to take public transportation home).</td>
+            </tr>
+            <tr>
+                <td>It’s quicker than medication abortion.</td>
+                <td>A health care provider has to perform the abortion, which may be triggering for people with a
+                    history of medical or other trauma.</td>
+            </tr>
+            <tr>
+                <td>You can be sedated during the abortion.</td>
+                <td>You will likely spend more time in the health center than if you had a medication abortion.</td>
+            </tr>
+            <tr>
+                <td>If you’re not sedated, the painful part of the abortion <br> usually only lasts five to ten minutes.
+                </td>
+                <td>You may have to wait in the waiting room for a while without knowing exactly when the abortion will
+                    take place.</td>
+            </tr>
+        </table>
+        <br>
+    </div>
+
+    <button class="accordion">Procedure (Pros and Cons)</button>
+    <div class="panel">
+        <br>
+        <table width=100%>
+            <tr>
+                <th style="width:5%">Pros</th>
+                <th style="width:5%">Cons</th>
+            </tr>
+            <tr>
+                <td>The abortion happens at home (or in a safe place of your choosing), which may feel more private or
+                    comfortable.</td>
+                <td>It takes longer for the abortion to finish happening with the abortion pill than with an abortion
+                    procedure, and the worst of the discomfort or pain can last several hours.</td>
+            </tr>
+            <tr>
+                <td>You can have your partner, BFF, parent, or anyone you want there with you while the abortion
+                    happens. You can also do it without having a support person there if that works better for you.</td>
+                <td>In a small number of cases, medication abortion doesn’t work, and you may need an extra dose of the
+                    second medication or an abortion procedure. This is more likely to happen if your pregnancy is more
+                    than 9 weeks along.</td>
+            </tr>
+            <tr>
+                <td>It’s 87-98% effective, depending on how far along you are and what medications you are given.
+                    Your provider may recommend an extra dose of the medicine if you are further along in pregnancy.
+                    You will likely spend less time in person at a health center if you choose the abortion pill than if
+                    you choose the abortion procedure.
+                    In fact, many states allow you to get abortion pills online through telehealth.</td>
+                <td>You need somewhere safe and comfortable where you can have your abortion, so it may not be a good
+                    option if you are unhoused or if you need to keep your abortion private from someone you live with.
+                </td>
+            </tr>
+            <tr>
+                <td>You can have the abortion at a time that works for you and your schedule, like after work, while
+                    your kids are at school, or when your parents are at work.</td>
+                <td>There’s no option to be sedated with the abortion pill like there is with the abortion procedure.
+                </td>
+            </tr>
+        </table>
+        <br>
+    </div>
+
+    <script>
+        var acc = document.getElementsByClassName("accordion");
+        var i;
+
+        for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.display === "block") {
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
