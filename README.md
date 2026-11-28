@@ -1,2 +1,3 @@
-# HackHolyoke2024
-An informational website about abortion law created for the hackathon HackHolyoke2024
+# HackHolyoke2024 Project
+## Developed an informational responsive, multi-page website on US abortion policies
+## Languages used: HTML, CSS, JavaScript
